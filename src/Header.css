@@ -1,0 +1,78 @@
+/* components/Header.css */
+
+.header {
+  background-color: #4a90e2;  padding: 15px 0;
+  color: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.6rem;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ddedff;
+}
+
+/* Dropdown Styles */
+.nav-link-dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #357ab8;
+  min-width: 160px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  border-radius: 0 0 6px 6px;
+  z-index: 200;
+  padding: 0.5rem 0;
+  margin: 0;
+  list-style: none;
+}
+
+.dropdown-link {
+  display: block;
+  color: white;
+  padding: 0.5rem 1.2rem;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: background 0.2s;
+}
+
+.dropdown-link:hover {
+  background: #285a8c;
+  color: #ddedff;
+}
+

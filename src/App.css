@@ -1,0 +1,101 @@
+/* App.css */
+
+form {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px 25px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+form h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+  font-weight: 700;
+  font-size: 1.8rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 18px;
+  color: #555;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+input[type="url"] {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 6px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+input[type="url"]:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0 0 6px rgba(74, 144, 226, 0.5);
+}
+
+button[type="submit"] {
+  width: 100%;
+  padding: 12px 0;
+  margin-top: 15px;
+  background-color: #4a90e2;
+  color: white;
+  font-weight: 700;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: #357ABD;
+}
+
+button[type="submit"]:active {
+  background-color: #2a5d8f;
+}
+
+@media (max-width: 520px) {
+  form {
+    margin: 20px 15px;
+    padding: 20px 15px;
+  }
+}
+
+.footer {
+  width: 100%;
+  padding: 1rem 0;
+  margin-top: 100px;
+  background-color: #4a90e2;
+  color: #fff;
+  text-align: center;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  z-index: 100;
+  font-size: 0.95rem;
+}
+
+/* Social Media Icons im Footer */
+.social-icons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 8px;
+}
+.social-icons a svg {
+  transition: transform 0.2s;
+}
+.social-icons a:hover svg {
+  transform: scale(1.15);
+  opacity: 0.8;
+}
